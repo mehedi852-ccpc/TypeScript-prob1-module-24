@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const findMenuItemsByTag = (menu, tag) => {
+    let result = menu.filter(item => item.tag === tag);
+    return result;
+};
+console.log(findMenuItemsByTag([
+    { name: "Veggie Bowl", price: 350, tag: "vegan" },
+    { name: "Tofu Wrap", price: 300, tag: "vegan" },
+    { name: "Chicken Wings", price: 450, tag: "spicy" },
+    { name: "Beef Burger", price: 500, tag: "spicy" }
+], "vegan"));
+console.log(findMenuItemsByTag([], "spicy"));
+//# sourceMappingURL=problem7.js.map
